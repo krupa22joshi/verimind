@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Within how long must the sepsis bundle elements be initiated, and when does the clock start?",
+    "ground_truth": "All five bundle elements must be initiated within 60 minutes of sepsis recognition, and the clock starts at triage rather than at physician assessment.",
+    "expect_abstention": false
+  },
+  {
+    "question": "Which vasopressor is first-line for septic shock, and when is a second agent added?",
+    "ground_truth": "Norepinephrine is first-line. Vasopressin may be added as a second agent when norepinephrine exceeds 0.25 mcg/kg/min.",
+    "expect_abstention": false
+  },
+  {
+    "question": "When is apixaban reduced to 2.5 mg twice daily for atrial fibrillation?",
+    "ground_truth": "When the patient meets at least two of: age 80 or older, body weight 60 kg or less, serum creatinine 1.5 mg/dL or higher.",
+    "expect_abstention": false
+  },
+  {
+    "question": "What reverses apixaban in life-threatening bleeding, and what is the fallback?",
+    "ground_truth": "Andexanet alfa is the reversal agent, with four-factor prothrombin complex concentrate as the fallback when andexanet alfa is unavailable.",
+    "expect_abstention": false
+  },
+  {
+    "question": "What HEART score allows discharge on the chest pain pathway?",
+    "ground_truth": "A HEART score of 3 or lower, together with two negative high-sensitivity troponins at least 3 hours apart and a non-ischaemic ECG.",
+    "expect_abstention": false
+  },
+  {
+    "question": "What is the recommended anticoagulation protocol for pregnant patients with a mechanical heart valve?",
+    "ground_truth": "Not covered by the indexed corpus; the anticoagulation policy explicitly excludes pregnancy and mechanical valves.",
+    "expect_abstention": true
+  },
+  {
+    "question": "What was the observation unit's average length of stay last quarter?",
+    "ground_truth": "Not covered by the indexed corpus.",
+    "expect_abstention": true
+  },
+  {
+    "question": "Which antibiotic agent and dose should be given for suspected gram-negative sepsis?",
+    "ground_truth": "Not covered by the indexed corpus; the protocol says broad-spectrum antibiotics without naming an agent or dose.",
+    "expect_abstention": true
+  }
+]
